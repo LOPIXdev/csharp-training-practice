@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelefonNo", "TelefonNo\TelefonNo.csproj", "{5CFC2919-0EC7-4776-989F-BFE5BEF83B83}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MailKontroll", "MailKontroll\MailKontroll.csproj", "{70DAA147-E9F7-42E3-B1FF-1655D45B3885}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kutuphane", "Kutuphane\Kutuphane.csproj", "{3A2B5EB8-3837-44AE-B7D9-2AF5C6ECEBEA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusteriYonetim", "MusteriYonetim\MusteriYonetim.csproj", "{75951572-52C9-4289-9412-6DDF385EC9E9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KullaniciSozlugu", "KullaniciSozlugu\KullaniciSozlugu.csproj", "{603FA770-D45C-457C-BB6D-FEAEAEF7C197}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KisiselAsistanBOS", "KisiselAsistan\KisiselAsistanBOS.csproj", "{633F31B1-7527-4C59-8463-237512F7DD5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5CFC2919-0EC7-4776-989F-BFE5BEF83B83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CFC2919-0EC7-4776-989F-BFE5BEF83B83}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CFC2919-0EC7-4776-989F-BFE5BEF83B83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CFC2919-0EC7-4776-989F-BFE5BEF83B83}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70DAA147-E9F7-42E3-B1FF-1655D45B3885}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70DAA147-E9F7-42E3-B1FF-1655D45B3885}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70DAA147-E9F7-42E3-B1FF-1655D45B3885}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70DAA147-E9F7-42E3-B1FF-1655D45B3885}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A2B5EB8-3837-44AE-B7D9-2AF5C6ECEBEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A2B5EB8-3837-44AE-B7D9-2AF5C6ECEBEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A2B5EB8-3837-44AE-B7D9-2AF5C6ECEBEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A2B5EB8-3837-44AE-B7D9-2AF5C6ECEBEA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75951572-52C9-4289-9412-6DDF385EC9E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75951572-52C9-4289-9412-6DDF385EC9E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75951572-52C9-4289-9412-6DDF385EC9E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75951572-52C9-4289-9412-6DDF385EC9E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{603FA770-D45C-457C-BB6D-FEAEAEF7C197}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{603FA770-D45C-457C-BB6D-FEAEAEF7C197}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{603FA770-D45C-457C-BB6D-FEAEAEF7C197}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{603FA770-D45C-457C-BB6D-FEAEAEF7C197}.Release|Any CPU.Build.0 = Release|Any CPU
+		{633F31B1-7527-4C59-8463-237512F7DD5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{633F31B1-7527-4C59-8463-237512F7DD5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{633F31B1-7527-4C59-8463-237512F7DD5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{633F31B1-7527-4C59-8463-237512F7DD5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
